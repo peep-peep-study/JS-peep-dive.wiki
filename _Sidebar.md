@@ -28,6 +28,6 @@
   <summary><h3>4주차</h3></summary>
   <ul>
     <li><a href="https://github.com/peep-peep-study/JS-peep-dive/wiki/%ED%81%B4%EB%A1%9C%EC%A0%80">클로저</a></li>
-    <li><a href="">가비지컬렉션</a></li>
+    <li><a href="https://github.com/peep-peep-study/JS-peep-dive/wiki/%EA%B0%80%EB%B9%84%EC%A7%80%EC%BB%AC%EB%A0%89%EC%85%98">가비지컬렉션</a></li>
   </ul>
 </details>
