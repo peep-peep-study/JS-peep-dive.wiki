@@ -31,3 +31,13 @@
     <li><a href="https://github.com/peep-peep-study/JS-peep-dive/wiki/%EA%B0%80%EB%B9%84%EC%A7%80%EC%BB%AC%EB%A0%89%EC%85%98">가비지컬렉션</a></li>
   </ul>
 </details>
+
+<details>
+  <summary><h3>7주차</h3></summary>
+  <ul>
+    <li><a href="https://github.com/peep-peep-study/JS-peep-dive/wiki/%EB%AA%A8%EB%93%88">모듈</a></li>
+    <li><a href="https://github.com/peep-peep-study/JS-peep-dive/wiki/%EB%AA%A8%EB%93%88-%EB%B2%88%EB%93%A4%EB%9F%AC(%EC%9B%B9%ED%8C%A9)">모듈 번들러 (웹팩)</a></li>
+    <li><a href="https://github.com/peep-peep-study/JS-peep-dive/wiki/%EB%B0%94%EB%B2%A8">바벨</a></li>
+  </ul>
+</details>
+
