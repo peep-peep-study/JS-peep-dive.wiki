@@ -36,7 +36,7 @@
   <summary><h3>5,6주차</h3></summary>
   <ul>
     <li><a href="https://github.com/peep-peep-study/JS-peep-dive/wiki/%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80-%EB%A0%8C%EB%8D%94%EB%A7%81">브라우저 렌더링</a></li>
-    <li><a href="https://github.com/peep-peep-study/JS-peep-dive/wiki/%EA%B0%80%EB%B9%84%EC%A7%80%EC%BB%AC%EB%A0%89%EC%85%98">가비지컬렉션</a></li>
+    <li><a href="https://github.com/peep-peep-study/JS-peep-dive/wiki/%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EB%A3%A8%ED%94%84">이벤트루프</a></li>
   </ul>
 </details>
 
