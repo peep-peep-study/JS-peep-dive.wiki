@@ -44,7 +44,7 @@
   <summary><h3>7주차</h3></summary>
   <ul>
     <li><a href="https://github.com/peep-peep-study/JS-peep-dive/wiki/%EB%AA%A8%EB%93%88">모듈</a></li>
-    <li><a href="https://github.com/peep-peep-study/JS-peep-dive/wiki/%EB%AA%A8%EB%93%88-%EB%B2%88%EB%93%A4%EB%9F%AC(%EC%9B%B9%ED%8C%A9)">이벤트 루프</a></li>
+    <li><a href="https://github.com/peep-peep-study/JS-peep-dive/wiki/%EB%AA%A8%EB%93%88-%EB%B2%88%EB%93%A4%EB%9F%AC(%EC%9B%B9%ED%8C%A9)">웹팩</a></li>
     <li><a href="https://github.com/peep-peep-study/JS-peep-dive/wiki/%EB%B0%94%EB%B2%A8">바벨</a></li>
   </ul>
 </details>
