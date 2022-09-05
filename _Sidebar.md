@@ -35,7 +35,7 @@
 <details>
   <summary><h3>5,6주차</h3></summary>
   <ul>
-    <li><a href="">클로저</a></li>
+    <li><a href="https://github.com/peep-peep-study/JS-peep-dive/wiki/%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80-%EB%A0%8C%EB%8D%94%EB%A7%81">브라우저 렌더링</a></li>
     <li><a href="https://github.com/peep-peep-study/JS-peep-dive/wiki/%EA%B0%80%EB%B9%84%EC%A7%80%EC%BB%AC%EB%A0%89%EC%85%98">가비지컬렉션</a></li>
   </ul>
 </details>
@@ -44,7 +44,7 @@
   <summary><h3>7주차</h3></summary>
   <ul>
     <li><a href="https://github.com/peep-peep-study/JS-peep-dive/wiki/%EB%AA%A8%EB%93%88">모듈</a></li>
-    <li><a href="https://github.com/peep-peep-study/JS-peep-dive/wiki/%EB%AA%A8%EB%93%88-%EB%B2%88%EB%93%A4%EB%9F%AC(%EC%9B%B9%ED%8C%A9)">모듈 번들러 (웹팩)</a></li>
+    <li><a href="https://github.com/peep-peep-study/JS-peep-dive/wiki/%EB%AA%A8%EB%93%88-%EB%B2%88%EB%93%A4%EB%9F%AC(%EC%9B%B9%ED%8C%A9)">이벤트 루프</a></li>
     <li><a href="https://github.com/peep-peep-study/JS-peep-dive/wiki/%EB%B0%94%EB%B2%A8">바벨</a></li>
   </ul>
 </details>
