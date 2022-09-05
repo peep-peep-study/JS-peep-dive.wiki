@@ -33,6 +33,14 @@
 </details>
 
 <details>
+  <summary><h3>5,6주차</h3></summary>
+  <ul>
+    <li><a href="">클로저</a></li>
+    <li><a href="https://github.com/peep-peep-study/JS-peep-dive/wiki/%EA%B0%80%EB%B9%84%EC%A7%80%EC%BB%AC%EB%A0%89%EC%85%98">가비지컬렉션</a></li>
+  </ul>
+</details>
+
+<details>
   <summary><h3>7주차</h3></summary>
   <ul>
     <li><a href="https://github.com/peep-peep-study/JS-peep-dive/wiki/%EB%AA%A8%EB%93%88">모듈</a></li>
