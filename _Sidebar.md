@@ -37,6 +37,7 @@
   <ul>
     <li><a href="https://github.com/peep-peep-study/JS-peep-dive/wiki/%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80-%EB%A0%8C%EB%8D%94%EB%A7%81">브라우저 렌더링</a></li>
     <li><a href="https://github.com/peep-peep-study/JS-peep-dive/wiki/%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EB%A3%A8%ED%94%84">이벤트루프</a></li>
+    <li><a href="https://github.com/peep-peep-study/JS-peep-dive/wiki/%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EC%9C%84%EC%9E%84">이벤트위임</a></li>
   </ul>
 </details>
 
