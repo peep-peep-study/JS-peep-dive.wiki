@@ -11,7 +11,7 @@
 <details>
   <summary><h3>2주차</h3></summary>
   <ul>
-    <li><a href="https://github.com/peep-peep-study/JS-peep-dive/wiki/var,-let,-const">var, let, const</a></li>
+    <li><a href="https://github.com/peep-peep-study/JS-peep-dive/wiki/var,-let,-const">var, let, const</a></li>
     <li><a href="https://github.com/peep-peep-study/JS-peep-dive/wiki/%ED%98%B8%EC%9D%B4%EC%8A%A4%ED%8C%85">호이스팅</a></li>
   </ul>
 </details>
@@ -19,7 +19,7 @@
 <details>
   <summary><h3>3주차</h3></summary>
   <ul>
-    <li><a href="">스코프</a></li>
+    <li><a href="">스코프</a></li>
     <li><a href="">실행컨텍스트</a></li>
   </ul>
 </details>
@@ -47,6 +47,15 @@
     <li><a href="https://github.com/peep-peep-study/JS-peep-dive/wiki/%EB%AA%A8%EB%93%88">모듈</a></li>
     <li><a href="https://github.com/peep-peep-study/JS-peep-dive/wiki/%EB%AA%A8%EB%93%88-%EB%B2%88%EB%93%A4%EB%9F%AC(%EC%9B%B9%ED%8C%A9)">웹팩</a></li>
     <li><a href="https://github.com/peep-peep-study/JS-peep-dive/wiki/%EB%B0%94%EB%B2%A8">바벨</a></li>
+  </ul>
+</details>
+
+<details>
+  <summary><h3>8주차</h3></summary>
+  <ul>
+    <li><a href="https://github.com/peep-peep-study/JS-peep-dive/wiki/Promise">프로미스</a></li>
+    <li><a href="https://github.com/peep-peep-study/JS-peep-dive/wiki/Generator-&-Iterator">제너레이터, 이터레이터</a></li>
+    <li><a href="https://github.com/peep-peep-study/JS-peep-dive/wiki/Async-&-Await">async, await</a></li>
   </ul>
 </details>
 
