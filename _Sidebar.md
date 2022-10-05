@@ -64,7 +64,7 @@
   <ul>
     <li><a href="https://github.com/peep-peep-study/JS-peep-dive/wiki/fetch">fetch</a></li>
     <li><a href="https://github.com/peep-peep-study/JS-peep-dive/wiki/ajax">ajax</a></li>
-    <li><a href="https://github.com/peep-peep-study/JS-peep-dive/wiki/Async-&-Await">XMLHttpRequest</a></li>
+    <li><a href="https://github.com/peep-peep-study/JS-peep-dive/wiki/XMLHttpRequest">XMLHttpRequest</a></li>
   </ul>
 </details>
 
