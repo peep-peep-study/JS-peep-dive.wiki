@@ -7,6 +7,26 @@ A. 이터러블 프로토콜을 만족하고, 대상의 [Symbol.iterator] 가 �
 
 A. Generator는 [Symbol.iterator] 가 이터레이터 프로토콜을 만족하는 자기 자신을 반환한다는 점에서 의미있는 순회가 가능한 Well-formed iterator라고 할 수 있습니다. Generator는 Well-formed iterator에 속하는 개념입니다.
 
+> Q. 다음의 코드에서는 무엇이 출력될까요?
+
+```js
+function* generatorFunc() {
+  yield 1;
+  return 2;
+  yield 3;
+}
+
+const a = generatorFunc();
+
+let next;
+
+while (!(next = a.next()).done) {
+   console.log(next.value);
+}
+```
+
+A. 1이 출력됩니다. 2가 리턴되기 전까지의 값만 출력하므로 1만 출력되는 코드입니다.
+
 > Q. 제너레이터로 무엇을 할 수 있나요?
 
 A. 무한스크롤과 yield를 활용하여 async await를 구현할 수 있습니다.
