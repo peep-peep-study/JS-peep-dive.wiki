@@ -2,6 +2,21 @@
 
 A. Async / Await은 제너레이터를 이용하여 구현되었습니다. 실제로 babel에 es5로 트랜스파일링을 적용해보면, Async 키워드는 generator로, await 키워드는 yield로 치환됩니다. 결국 async/await은 필요한 동작은 promise를 사용하고, 흐름 제어는 제너레이터를 사용한 문법입니다.
 
+> Q. await를 사용한 async 함수와 사용하지 않은 async 함수의 차이는 뭐가 있을까요?
+
+A. async로 선언되었지만 await를 호출하지 않는 함수는 오류가 발생했을 때 동기적으로 에러가 발생하지 않고 Promise 내부에서 reject되는 형태로 처리가 되어 함수가 끝까지 실행됩니다. 다음의 예시를 보면 이해가 좀 더 잘 될 겁니다.
+```js
+async function anAsyncFunc() {
+    console.log(1);
+    console.log(2);
+    throw new Error('error')
+}
+
+anAsyncFunc();
+console.log(3);
+```
+이러면 3은 출력되지 않는 거 아닌가라고 생각할 수 있지만 멀쩡하게 `1, 2, 3`이 모두 출력됩니다.
+
 > Q. async await 는 가독성 말고 어떤 장점이 있을까요?
 
 A. 에러는 호출자 방향으로 전파되어 호출자가 명확해여 에러를 처리할 수 있다. 콜백 함수를 인수로 전달받는 비동기 함수와는 달리 프로미스를 반환하는 비동기 함수는 명시적으로 호출할 수 있기 때문에 호출자가 명확하여 try catch문이나 Promise의 catch 후속 메서드를 통해 에러를 처리할 수 있다. 디버깅이 쉽다. 에러가 난 곳을 바로 확인이 가능하다.
