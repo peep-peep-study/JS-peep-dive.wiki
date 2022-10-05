@@ -8,6 +8,37 @@ A. Callback의 문제점을 해결하기 위해 등장하였습니다.
    - 비동기 작업의 반환값을 다시 사용하는 경우
    - 여러 비동기 작업을 수행해야 하는 경우
 
+> Q. Promise 객체의 catch 문의 유무가 무슨 차이가 있을까요?
+
+A. 다음의 코드를 보면 더 쉽게 이해할 수 있습니다.
+```js
+const a = new Promise((resolve, reject) => {
+    throw new Error('error');
+}).then(() => {
+    console.log('출력이 될까?');
+});
+
+const b = new Promise((resolve, reject) => {
+    throw new Error('error');
+}).then(() => {
+    console.log('출력이 될까?');
+}).catch(() => {
+    console.log('잡을까?');
+});
+
+const c = new Promise((resolve, reject) => {
+    throw new Error('error');
+}).catch(() => {
+    console.log('잡을까?');
+}).then(() => {
+    console.log('출력이 될까?');
+});
+```
+위의 a, b, c는 모두 상태와 출력 관련해서 차이가 있습니다.
+먼저 a에는 catch 문이 없습니다. 때문에 then이 출력되지 못하고 에러가 발생하는데 이때 Promise 객체의 상태는 rejected입니다.
+다음 b에는 catch 문이 있습니다. 그러나 에러로 인해 catch 문 앞에 있는 then이 실행되지 못하고 catch 문의 콜백 함수만 실행됩니다. 이때 Promise 객체의 상태는 fulfilled입니다.
+마지막 c에는 catch 문 다음에 then이 있습니다. 앞서 b에서 catch 문이 실행된 다음의 Promise 객체의 상태는 fulfilled였습니다. 정상적으로 실행된 Promise 객체라는 뜻입니다. 때문에 catch 문 뒤에 있는 then 문은 정상적으로 실행됩니다.
+
 > Q. Promise가 도입되게 된 이유에는 무엇이 있을까요?
 
 A. 첫 번째로, 콜백 헬을 해결해줍니다. 프로미스 이전의 경우 비동기 처리 결과에 대한 후속 처리를 수행하는 콜백함수를 처리하여야 한다. 그런데 비동기 함수의 처리 결과를 통해 다음 비동기 통신을 할 경우에 계속 해서 콜백 함수를 호출해야함으로써 콜백함수 가 중첩되어 복잡도가 높아진다. 하지만 Promise의 경우 then과 catch finally등으로 프로미스 체이닝을 통해서 이어지는 비동기 통신을 진행할 수 있게 되었다. 두 번째로, 에러 처리를 위해서다. 비동기 함수의 경우 실행 되었을 때 실행 컨텍스트가 생성되어 콜 스택에 푸시 되어 실행되지만 콜백 함수가 호출되는 것을 기다리지 않고 즉시 종료되어 콜 스택에서 제거된다. 이후 Web api에서 비동기 관련 일을 처리하고 이것이 완료되면 태스크 큐로 푸시 되고 콜 스택이 비어졌을 때에만 이벤트가 실행되게 됩니다. 에러는 호출자 방향으로 전파되는데 해당 경우 에러를 발생시키는 콜백함수는 setTimeout이 아니므로 try catch문에서 에러가 잡힐 수 없다. 이를 Promise는 reject상태를 만들어 catch 후속 메서드로 then내부에서 발생하는 에러까지도 처리할 수 있게 되었다.
