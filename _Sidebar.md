@@ -60,6 +60,14 @@
 </details>
 
 <details>
+  <summary><h3>10주차</h3></summary>
+  <ul>
+    <li><a href="https://github.com/peep-peep-study/JS-peep-dive/wiki/this">this</a></li>
+    <li><a href="https://github.com/peep-peep-study/JS-peep-dive/wiki/%EC%BB%B4%ED%8C%8C%EC%9D%BC%EB%9F%AC-&-%EC%9D%B8%ED%84%B0%ED%94%84%EB%A6%AC%ED%84%B0">컴파일러와 인터프리터</a></li>
+  </ul>
+</details>
+
+<details>
   <summary><h3>11주차</h3></summary>
   <ul>
     <li><a href="https://github.com/peep-peep-study/JS-peep-dive/wiki/fetch">fetch</a></li>
