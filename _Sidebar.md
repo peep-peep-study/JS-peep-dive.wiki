@@ -60,6 +60,14 @@
 </details>
 
 <details>
+  <summary><h3>9주차</h3></summary>
+  <ul>
+    <li><a href="https://github.com/peep-peep-study/JS-peep-dive/wiki/%ED%94%84%EB%A1%9C%ED%86%A0%ED%83%80%EC%9E%85">프로토타입</a></li>
+    <li><a href="https://github.com/peep-peep-study/JS-peep-dive/wiki/%ED%81%B4%EB%9E%98%EC%8A%A4">클래스</a></li>
+  </ul>
+</details>
+
+<details>
   <summary><h3>10주차</h3></summary>
   <ul>
     <li><a href="https://github.com/peep-peep-study/JS-peep-dive/wiki/this">this</a></li>
